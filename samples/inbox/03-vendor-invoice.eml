@@ -1,0 +1,30 @@
+From: Millstone Flour Accounts <billing@millstone-flour.example.com>
+To: Priya Shah <priya@brightleaf.example.com>
+Subject: Invoice INV-4471 from Millstone Flour Co.
+Date: Mon, 14 Dec 2026 07:00:00 -0500
+Message-ID: <inv-4471@millstone-flour.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0529375118156530586=="
+
+--===============0529375118156530586==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Brightleaf Bakery,
+
+Please find attached invoice INV-4471 for your December flour delivery. Amoun=
+t due: $1,284.50. Payment is due by December 31, 2026.
+
+Thank you for your business.
+Millstone Flour Co. Accounts Team
+
+--===============0529375118156530586==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice-INV-4471.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKJSBzeW50aGV0aWMgcGxhY2Vob2xkZXIgYXR0YWNobWVudCAtIG5ldmVyIG9wZW5l
+ZCBieSBpbmJveC1hc3Npc3RhbnQK
+
+--===============0529375118156530586==--

@@ -1,0 +1,30 @@
+From: OvenPro Service <service@ovenpro.example.com>
+To: Priya Shah <priya@brightleaf.example.com>
+Subject: Service report: deck oven maintenance completed
+Date: Sat, 12 Dec 2026 15:30:00 -0500
+Message-ID: <svc-8812@ovenpro.example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6426690892449266561=="
+
+--===============6426690892449266561==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Priya,
+
+Our technician completed the scheduled maintenance on your deck oven on 12 De=
+cember. Everything is working normally and no further action is needed. The r=
+eport is attached for your records.
+
+OvenPro Service Team
+
+--===============6426690892449266561==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="service-report-8812.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKJSBzeW50aGV0aWMgcGxhY2Vob2xkZXIgYXR0YWNobWVudCAtIG5ldmVyIG9wZW5l
+ZCBieSBpbmJveC1hc3Npc3RhbnQK
+
+--===============6426690892449266561==--

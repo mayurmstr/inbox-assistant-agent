@@ -1,0 +1,15 @@
+From: Harbor Community Bank Security <security@harborbank-alerts.example.net>
+To: Priya Shah <priya@brightleaf.example.com>
+Subject: Action required: your business account will be suspended
+Date: Tue, 15 Dec 2026 03:47:00 -0500
+Message-ID: <alert-88231@harborbank-alerts.example.net>
+Reply-To: verify@account-check.example.org
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear customer,</p><p>We detected unusual sign-in activity on your business=
+ account. Your account will be suspended within 24 hours unless you verify yo=
+ur password and card details.</p><p><a href=3D"http://account-check.example.o=
+rg/login?id=3D88231">https://online.harborbank.example.com/secure</a></p><p>H=
+arbor Community Bank Security Team</p>

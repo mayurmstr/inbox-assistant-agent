@@ -1,0 +1,29 @@
+From: City Food Safety Office <inspections@foodsafety.example.org>
+To: Priya Shah <priya@brightleaf.example.com>
+Subject: Annual food safety inspection - please schedule
+Date: Fri, 11 Dec 2026 10:00:00 -0500
+Message-ID: <insp-2027-118@foodsafety.example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0834496169911021408=="
+
+--===============0834496169911021408==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear business owner,
+
+Your annual food safety inspection is due. Please schedule an inspection slot=
+ using the attached booking form and return it by January 10, 2027.
+
+City Food Safety Office
+
+--===============0834496169911021408==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="inspection-booking-form.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKJSBzeW50aGV0aWMgcGxhY2Vob2xkZXIgYXR0YWNobWVudCAtIG5ldmVyIG9wZW5l
+ZCBieSBpbmJveC1hc3Npc3RhbnQK
+
+--===============0834496169911021408==--
