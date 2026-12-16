@@ -164,7 +164,7 @@ All sample people, companies and addresses are invented. Domains are `example.co
 
 ## Need an agent like this for your business?
 
-Software Mistry builds end-to-end software, test automation and AI agents that are safe by design: https://github.com/mayurmstr
+Software Mistry builds end-to-end software, test automation and AI agents that are safe by design: https://softwaremistry.in
 
 ## License
 

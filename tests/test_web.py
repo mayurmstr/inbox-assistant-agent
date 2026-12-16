@@ -28,7 +28,7 @@ def test_index_page_has_copy_but_no_send(client):
     html = client.get("/").text
     assert "Copy draft" in html
     assert "Mock mode" in html
-    assert "Built by" in html and "https://github.com/mayurmstr" in html
+    assert "Built by" in html and "https://softwaremistry.in" in html
     lowered = html.lower()
     assert ">send<" not in lowered and "/api/send" not in lowered
     assert "innerhtml" not in lowered  # email content is rendered as text only
